@@ -55,9 +55,7 @@ Better understand the general overview of the schematics of an application.
 
 Visually express any specific needs of a system and disseminate that information throughout the business.
 
-Create detailed charts that…
 
-<img width="821" height="516" alt="image" src="https://github.com/user-attachments/assets/ecbe9c7c-729d-4fa1-94d1-a7b483196eda" />
 
 # COMMUNICTION DIAGRAM:
 
