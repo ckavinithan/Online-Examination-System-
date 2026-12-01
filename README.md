@@ -54,6 +54,8 @@ Class diagrams offer a number of bend is for any organization. Use UML class dia
 Better understand the general overview of the schematics of an application.
 
 Visually express any specific needs of a system and disseminate that information throughout the business.
+Create detailed charts that…
+<img width="1247" height="890" alt="image" src="https://github.com/user-attachments/assets/338ee80b-ef49-459d-988a-d8134b8ca7c6" />
 
 
 
