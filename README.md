@@ -1,7 +1,7 @@
 # Online-Examination-System
-# Reg No:
-# Name:
-# Date:
+# Reg No:212225230134
+# Name:Kavinithan C
+# Date:01/10/26
 
 
 # AIM:
@@ -38,7 +38,7 @@ Specifying the context and requirements of a system
 → Modeling the basic flow of events in a sina use case.
 
 
-
+<img width="756" height="610" alt="image" src="https://github.com/user-attachments/assets/c49db325-125b-4f67-8f06-7f50934eb50d" />
 
 
 
@@ -57,7 +57,7 @@ Visually express any specific needs of a system and disseminate that information
 
 Create detailed charts that…
 
-
+<img width="821" height="516" alt="image" src="https://github.com/user-attachments/assets/ecbe9c7c-729d-4fa1-94d1-a7b483196eda" />
 
 # COMMUNICTION DIAGRAM:
 
@@ -65,6 +65,7 @@ A communication diagram offers the same information as a sequence diagram, but w
 
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
+<img width="805" height="491" alt="image" src="https://github.com/user-attachments/assets/8c9b7637-9990-436c-8995-11446b7c811f" />
 
 
 
@@ -76,6 +77,7 @@ organization of the layered architecture within any UML classifier, such as a so
 
 A well-designed package diagram provides numerous benefits to those looking to create a visualization of their UML system or project.
 
+<img width="809" height="486" alt="image" src="https://github.com/user-attachments/assets/c159c5df-b548-4a40-89de-3099b3db6903" />
 
 
 
@@ -95,6 +97,7 @@ Demonstrate the logic of an algorithm.
 
 Describe the steps performed in a UML use case.
 
+<img width="676" height="807" alt="image" src="https://github.com/user-attachments/assets/634f9d52-1dc7-4bb5-ba8f-d5036ad73971" />
 
 
 
@@ -118,10 +121,14 @@ Plan and understand the detailed functionality of an existing or future scenario
 
 
 
+<img width="816" height="550" alt="image" src="https://github.com/user-attachments/assets/7d2cad9f-7021-4b07-9583-8ac755d0c966" />
 
 
 
 # RESULT
 
 Thus the project to develop Online Examination system was developed using Star UML Software is done successfully.
+
+
+# COMMUNICTION DIAGRAM:
 
